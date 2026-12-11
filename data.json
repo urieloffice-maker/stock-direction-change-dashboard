@@ -1,87 +1,87 @@
 {
-  "updated_at": "2026-12-10 05:09:49 UTC",
+  "updated_at": "2026-12-11 07:13:58 UTC",
   "fear_and_greed": {
-    "score": 28.8,
-    "rating": "פחד",
-    "updated_at": "2026-12-10"
+    "score": 24.1,
+    "rating": "פחד קיצוני",
+    "updated_at": "2026-12-11"
   },
-  "skew_index": 137.02,
+  "skew_index": 140.11,
   "win_rate": 0.0,
   "global_sectors": [
     {
       "name": "תקשורת (XLC)",
       "ticker": "XLC",
-      "return_20d": 2.52,
+      "return_20d": 1.83,
       "trend": "עולה",
       "status": "חזק"
     },
     {
       "name": "צריכה בסיסית (XLP)",
       "ticker": "XLP",
-      "return_20d": -0.07,
-      "trend": "ניטרלי",
-      "status": "ניטרלי"
-    },
-    {
-      "name": "תשתיות (XLU)",
-      "ticker": "XLU",
-      "return_20d": -0.23,
-      "trend": "ניטרלי",
-      "status": "ניטרלי"
-    },
-    {
-      "name": "אנרגיה (XLE)",
-      "ticker": "XLE",
-      "return_20d": -0.87,
-      "trend": "יורד",
-      "status": "ניטרלי"
-    },
-    {
-      "name": "נדל״ן (XLRE)",
-      "ticker": "XLRE",
-      "return_20d": -0.87,
-      "trend": "יורד",
-      "status": "ניטרלי"
-    },
-    {
-      "name": "תעשייה (XLI)",
-      "ticker": "XLI",
-      "return_20d": -1.4,
+      "return_20d": -1.26,
       "trend": "יורד",
       "status": "נחלש/חלש"
     },
     {
-      "name": "חומרים (XLB)",
-      "ticker": "XLB",
-      "return_20d": -2.34,
+      "name": "תשתיות (XLU)",
+      "ticker": "XLU",
+      "return_20d": -2.12,
+      "trend": "יורד",
+      "status": "נחלש/חלש"
+    },
+    {
+      "name": "נדל״ן (XLRE)",
+      "ticker": "XLRE",
+      "return_20d": -2.23,
+      "trend": "יורד",
+      "status": "נחלש/חלש"
+    },
+    {
+      "name": "אנרגיה (XLE)",
+      "ticker": "XLE",
+      "return_20d": -3.95,
+      "trend": "יורד",
+      "status": "נחלש/חלש"
+    },
+    {
+      "name": "תעשייה (XLI)",
+      "ticker": "XLI",
+      "return_20d": -4.12,
       "trend": "יורד",
       "status": "נחלש/חלש"
     },
     {
       "name": "בריאות (XLV)",
       "ticker": "XLV",
-      "return_20d": -2.72,
+      "return_20d": -4.36,
+      "trend": "יורד",
+      "status": "נחלש/חלש"
+    },
+    {
+      "name": "חומרים (XLB)",
+      "ticker": "XLB",
+      "return_20d": -4.95,
       "trend": "יורד",
       "status": "נחלש/חלש"
     },
     {
       "name": "צריכה מחזורית (XLY)",
       "ticker": "XLY",
-      "return_20d": -3.54,
+      "return_20d": -5.06,
       "trend": "יורד",
       "status": "נחלש/חלש"
     },
     {
       "name": "פיננסים (XLF)",
       "ticker": "XLF",
-      "return_20d": -4.14,
+      "return_20d": -6.08,
       "trend": "יורד",
       "status": "נחלש/חלש"
     },
     {
       "name": "טכנולוגיה (XLK)",
       "ticker": "XLK",
-      "return_20d": -7.74,
+      "return_20d": -11.26,
       "trend": "יורד",
       "status": "נחלש/חלש"
     }
@@ -90,13 +90,9 @@
     "S&P 500": {
       "weighted_risk_score": 51.2,
       "overall_status": "סיכון גבוה",
-      "conclusion": "השוק מתוח ונצפים סימני אזהרה. מומלץ לצמצם חשיפה בסקטורים: תעשייה (XLI), חומרים (XLB), בריאות (XLV), צריכה מחזורית (XLY), פיננסים (XLF), טכנולוגיה (XLK).",
+      "conclusion": "השוק מתוח ונצפים סימני אזהרה. מומלץ לצמצם חשיפה בסקטורים: צריכה בסיסית (XLP), תשתיות (XLU), נדל״ן (XLRE), אנרגיה (XLE), תעשייה (XLI), בריאות (XLV), חומרים (XLB), צריכה מחזורית (XLY), פיננסים (XLF), טכנולוגיה (XLK).",
       "is_divergent": false,
       "history": [
-        {
-          "date": "2026-10-30",
-          "score": 58.2
-        },
         {
           "date": "2026-10-31",
           "score": 40.8
@@ -212,13 +208,13 @@
         {
           "date": "2026-12-10",
           "score": 51.2
+        },
+        {
+          "date": "2026-12-11",
+          "score": 51.2
         }
       ],
       "rsp_chart": [
-        {
-          "date": "2026-06-22",
-          "ratio": 0.0279
-        },
         {
           "date": "2026-06-23",
           "ratio": 0.0283
@@ -694,83 +690,87 @@
         {
           "date": "2026-12-09",
           "ratio": 0.0301
+        },
+        {
+          "date": "2026-12-10",
+          "ratio": 0.0301
         }
       ],
       "sectors": [
         {
           "name": "תקשורת (XLC)",
           "ticker": "XLC",
-          "return_20d": 2.52,
+          "return_20d": 1.83,
           "trend": "עולה",
           "status": "חזק"
         },
         {
           "name": "צריכה בסיסית (XLP)",
           "ticker": "XLP",
-          "return_20d": -0.07,
-          "trend": "ניטרלי",
-          "status": "ניטרלי"
-        },
-        {
-          "name": "תשתיות (XLU)",
-          "ticker": "XLU",
-          "return_20d": -0.23,
-          "trend": "ניטרלי",
-          "status": "ניטרלי"
-        },
-        {
-          "name": "אנרגיה (XLE)",
-          "ticker": "XLE",
-          "return_20d": -0.87,
-          "trend": "יורד",
-          "status": "ניטרלי"
-        },
-        {
-          "name": "נדל״ן (XLRE)",
-          "ticker": "XLRE",
-          "return_20d": -0.87,
-          "trend": "יורד",
-          "status": "ניטרלי"
-        },
-        {
-          "name": "תעשייה (XLI)",
-          "ticker": "XLI",
-          "return_20d": -1.4,
+          "return_20d": -1.26,
           "trend": "יורד",
           "status": "נחלש/חלש"
         },
         {
-          "name": "חומרים (XLB)",
-          "ticker": "XLB",
-          "return_20d": -2.34,
+          "name": "תשתיות (XLU)",
+          "ticker": "XLU",
+          "return_20d": -2.12,
+          "trend": "יורד",
+          "status": "נחלש/חלש"
+        },
+        {
+          "name": "נדל״ן (XLRE)",
+          "ticker": "XLRE",
+          "return_20d": -2.23,
+          "trend": "יורד",
+          "status": "נחלש/חלש"
+        },
+        {
+          "name": "אנרגיה (XLE)",
+          "ticker": "XLE",
+          "return_20d": -3.95,
+          "trend": "יורד",
+          "status": "נחלש/חלש"
+        },
+        {
+          "name": "תעשייה (XLI)",
+          "ticker": "XLI",
+          "return_20d": -4.12,
           "trend": "יורד",
           "status": "נחלש/חלש"
         },
         {
           "name": "בריאות (XLV)",
           "ticker": "XLV",
-          "return_20d": -2.72,
+          "return_20d": -4.36,
+          "trend": "יורד",
+          "status": "נחלש/חלש"
+        },
+        {
+          "name": "חומרים (XLB)",
+          "ticker": "XLB",
+          "return_20d": -4.95,
           "trend": "יורד",
           "status": "נחלש/חלש"
         },
         {
           "name": "צריכה מחזורית (XLY)",
           "ticker": "XLY",
-          "return_20d": -3.54,
+          "return_20d": -5.06,
           "trend": "יורד",
           "status": "נחלש/חלש"
         },
         {
           "name": "פיננסים (XLF)",
           "ticker": "XLF",
-          "return_20d": -4.14,
+          "return_20d": -6.08,
           "trend": "יורד",
           "status": "נחלש/חלש"
         },
         {
           "name": "טכנולוגיה (XLK)",
           "ticker": "XLK",
-          "return_20d": -7.74,
+          "return_20d": -11.26,
           "trend": "יורד",
           "status": "נחלש/חלש"
         }
@@ -778,7 +778,7 @@
       "indicators": [
         {
           "name": "מרחק מממוצע נע 150 יום",
-          "val": "-3.85%",
+          "val": "-6.62%",
           "trend": "יורד",
           "status": "תקין/בריא",
           "score": 20,
@@ -794,16 +794,16 @@
         },
         {
           "name": "S5FI (% מניות מעל ממוצע 50)",
-          "val": "30.1%",
-          "trend": "ניטרלי",
+          "val": "30.2%",
+          "trend": "עולה",
           "status": "ניטרלי",
           "score": 55,
           "desc": "חולשה פנימית ברוחב השוק (S5FI נחלש)"
         },
         {
           "name": "סנטימנט ופחד (VIX)",
-          "val": "20.73",
-          "trend": "יורד",
+          "val": "26.23",
+          "trend": "עולה",
           "status": "סימן אזהרה",
           "score": 65,
           "desc": "פחד ותנודתיות מוגברת בשוק"
@@ -826,7 +826,7 @@
         },
         {
           "name": "תיאבון לסיכון (XLY / XLP)",
-          "val": "1.277",
+          "val": "1.272",
           "trend": "יורד",
           "status": "סימן אזהרה",
           "score": 75,
@@ -837,13 +837,9 @@
     "NASDAQ": {
       "weighted_risk_score": 51.2,
       "overall_status": "סיכון גבוה",
-      "conclusion": "השוק מתוח ונצפים סימני אזהרה. מומלץ לצמצם חשיפה בסקטורים: תעשייה (XLI), חומרים (XLB), בריאות (XLV), צריכה מחזורית (XLY), פיננסים (XLF), טכנולוגיה (XLK).",
+      "conclusion": "השוק מתוח ונצפים סימני אזהרה. מומלץ לצמצם חשיפה בסקטורים: צריכה בסיסית (XLP), תשתיות (XLU), נדל״ן (XLRE), אנרגיה (XLE), תעשייה (XLI), בריאות (XLV), חומרים (XLB), צריכה מחזורית (XLY), פיננסים (XLF), טכנולוגיה (XLK).",
       "is_divergent": false,
       "history": [
-        {
-          "date": "2026-10-30",
-          "score": 58.2
-        },
         {
           "date": "2026-10-31",
           "score": 40.8
@@ -959,13 +955,13 @@
         {
           "date": "2026-12-10",
           "score": 51.2
+        },
+        {
+          "date": "2026-12-11",
+          "score": 51.2
         }
       ],
       "rsp_chart": [
-        {
-          "date": "2026-06-22",
-          "ratio": 0.008
-        },
         {
           "date": "2026-06-23",
           "ratio": 0.0081
@@ -1441,83 +1437,87 @@
         {
           "date": "2026-12-09",
           "ratio": 0.0091
+        },
+        {
+          "date": "2026-12-10",
+          "ratio": 0.0091
         }
       ],
       "sectors": [
         {
           "name": "תקשורת (XLC)",
           "ticker": "XLC",
-          "return_20d": 2.52,
+          "return_20d": 1.83,
           "trend": "עולה",
           "status": "חזק"
         },
         {
           "name": "צריכה בסיסית (XLP)",
           "ticker": "XLP",
-          "return_20d": -0.07,
-          "trend": "ניטרלי",
-          "status": "ניטרלי"
-        },
-        {
-          "name": "תשתיות (XLU)",
-          "ticker": "XLU",
-          "return_20d": -0.23,
-          "trend": "ניטרלי",
-          "status": "ניטרלי"
-        },
-        {
-          "name": "אנרגיה (XLE)",
-          "ticker": "XLE",
-          "return_20d": -0.87,
-          "trend": "יורד",
-          "status": "ניטרלי"
-        },
-        {
-          "name": "נדל״ן (XLRE)",
-          "ticker": "XLRE",
-          "return_20d": -0.87,
-          "trend": "יורד",
-          "status": "ניטרלי"
-        },
-        {
-          "name": "תעשייה (XLI)",
-          "ticker": "XLI",
-          "return_20d": -1.4,
+          "return_20d": -1.26,
           "trend": "יורד",
           "status": "נחלש/חלש"
         },
         {
-          "name": "חומרים (XLB)",
-          "ticker": "XLB",
-          "return_20d": -2.34,
+          "name": "תשתיות (XLU)",
+          "ticker": "XLU",
+          "return_20d": -2.12,
+          "trend": "יורד",
+          "status": "נחלש/חלש"
+        },
+        {
+          "name": "נדל״ן (XLRE)",
+          "ticker": "XLRE",
+          "return_20d": -2.23,
+          "trend": "יורד",
+          "status": "נחלש/חלש"
+        },
+        {
+          "name": "אנרגיה (XLE)",
+          "ticker": "XLE",
+          "return_20d": -3.95,
+          "trend": "יורד",
+          "status": "נחלש/חלש"
+        },
+        {
+          "name": "תעשייה (XLI)",
+          "ticker": "XLI",
+          "return_20d": -4.12,
           "trend": "יורד",
           "status": "נחלש/חלש"
         },
         {
           "name": "בריאות (XLV)",
           "ticker": "XLV",
-          "return_20d": -2.72,
+          "return_20d": -4.36,
+          "trend": "יורד",
+          "status": "נחלש/חלש"
+        },
+        {
+          "name": "חומרים (XLB)",
+          "ticker": "XLB",
+          "return_20d": -4.95,
           "trend": "יורד",
           "status": "נחלש/חלש"
         },
         {
           "name": "צריכה מחזורית (XLY)",
           "ticker": "XLY",
-          "return_20d": -3.54,
+          "return_20d": -5.06,
           "trend": "יורד",
           "status": "נחלש/חלש"
         },
         {
           "name": "פיננסים (XLF)",
           "ticker": "XLF",
-          "return_20d": -4.14,
+          "return_20d": -6.08,
           "trend": "יורד",
           "status": "נחלש/חלש"
         },
         {
           "name": "טכנולוגיה (XLK)",
           "ticker": "XLK",
-          "return_20d": -7.74,
+          "return_20d": -11.26,
           "trend": "יורד",
           "status": "נחלש/חלש"
         }
@@ -1525,7 +1525,7 @@
       "indicators": [
         {
           "name": "מרחק מממוצע נע 150 יום",
-          "val": "-7.30%",
+          "val": "-10.05%",
           "trend": "יורד",
           "status": "תקין/בריא",
           "score": 20,
@@ -1541,16 +1541,16 @@
         },
         {
           "name": "S5FI (% מניות מעל ממוצע 50)",
-          "val": "30.1%",
-          "trend": "ניטרלי",
+          "val": "30.2%",
+          "trend": "עולה",
           "status": "ניטרלי",
           "score": 55,
           "desc": "חולשה פנימית ברוחב השוק (S5FI נחלש)"
         },
         {
           "name": "סנטימנט ופחד (VIX)",
-          "val": "20.73",
-          "trend": "יורד",
+          "val": "26.23",
+          "trend": "עולה",
           "status": "סימן אזהרה",
           "score": 65,
           "desc": "פחד ותנודתיות מוגברת בשוק"
@@ -1573,7 +1573,7 @@
         },
         {
           "name": "תיאבון לסיכון (XLY / XLP)",
-          "val": "1.277",
+          "val": "1.272",
           "trend": "יורד",
           "status": "סימן אזהרה",
           "score": 75,
@@ -1584,13 +1584,9 @@
     "QQQ": {
       "weighted_risk_score": 51.2,
       "overall_status": "סיכון גבוה",
-      "conclusion": "השוק מתוח ונצפים סימני אזהרה. מומלץ לצמצם חשיפה בסקטורים: תעשייה (XLI), חומרים (XLB), בריאות (XLV), צריכה מחזורית (XLY), פיננסים (XLF), טכנולוגיה (XLK).",
+      "conclusion": "השוק מתוח ונצפים סימני אזהרה. מומלץ לצמצם חשיפה בסקטורים: צריכה בסיסית (XLP), תשתיות (XLU), נדל״ן (XLRE), אנרגיה (XLE), תעשייה (XLI), בריאות (XLV), חומרים (XLB), צריכה מחזורית (XLY), פיננסים (XLF), טכנולוגיה (XLK).",
       "is_divergent": false,
       "history": [
-        {
-          "date": "2026-10-30",
-          "score": 58.2
-        },
         {
           "date": "2026-10-31",
           "score": 40.8
@@ -1706,13 +1702,13 @@
         {
           "date": "2026-12-10",
           "score": 51.2
+        },
+        {
+          "date": "2026-12-11",
+          "score": 51.2
         }
       ],
       "rsp_chart": [
-        {
-          "date": "2026-06-22",
-          "ratio": 0.2833
-        },
         {
           "date": "2026-06-23",
           "ratio": 0.2919
@@ -2188,83 +2184,87 @@
         {
           "date": "2026-12-09",
           "ratio": 0.3339
+        },
+        {
+          "date": "2026-12-10",
+          "ratio": 0.3355
         }
       ],
       "sectors": [
         {
           "name": "תקשורת (XLC)",
           "ticker": "XLC",
-          "return_20d": 2.52,
+          "return_20d": 1.83,
           "trend": "עולה",
           "status": "חזק"
         },
         {
           "name": "צריכה בסיסית (XLP)",
           "ticker": "XLP",
-          "return_20d": -0.07,
-          "trend": "ניטרלי",
-          "status": "ניטרלי"
-        },
-        {
-          "name": "תשתיות (XLU)",
-          "ticker": "XLU",
-          "return_20d": -0.23,
-          "trend": "ניטרלי",
-          "status": "ניטרלי"
-        },
-        {
-          "name": "אנרגיה (XLE)",
-          "ticker": "XLE",
-          "return_20d": -0.87,
-          "trend": "יורד",
-          "status": "ניטרלי"
-        },
-        {
-          "name": "נדל״ן (XLRE)",
-          "ticker": "XLRE",
-          "return_20d": -0.87,
-          "trend": "יורד",
-          "status": "ניטרלי"
-        },
-        {
-          "name": "תעשייה (XLI)",
-          "ticker": "XLI",
-          "return_20d": -1.4,
+          "return_20d": -1.26,
           "trend": "יורד",
           "status": "נחלש/חלש"
         },
         {
-          "name": "חומרים (XLB)",
-          "ticker": "XLB",
-          "return_20d": -2.34,
+          "name": "תשתיות (XLU)",
+          "ticker": "XLU",
+          "return_20d": -2.12,
+          "trend": "יורד",
+          "status": "נחלש/חלש"
+        },
+        {
+          "name": "נדל״ן (XLRE)",
+          "ticker": "XLRE",
+          "return_20d": -2.23,
+          "trend": "יורד",
+          "status": "נחלש/חלש"
+        },
+        {
+          "name": "אנרגיה (XLE)",
+          "ticker": "XLE",
+          "return_20d": -3.95,
+          "trend": "יורד",
+          "status": "נחלש/חלש"
+        },
+        {
+          "name": "תעשייה (XLI)",
+          "ticker": "XLI",
+          "return_20d": -4.12,
           "trend": "יורד",
           "status": "נחלש/חלש"
         },
         {
           "name": "בריאות (XLV)",
           "ticker": "XLV",
-          "return_20d": -2.72,
+          "return_20d": -4.36,
+          "trend": "יורד",
+          "status": "נחלש/חלש"
+        },
+        {
+          "name": "חומרים (XLB)",
+          "ticker": "XLB",
+          "return_20d": -4.95,
           "trend": "יורד",
           "status": "נחלש/חלש"
         },
         {
           "name": "צריכה מחזורית (XLY)",
           "ticker": "XLY",
-          "return_20d": -3.54,
+          "return_20d": -5.06,
           "trend": "יורד",
           "status": "נחלש/חלש"
         },
         {
           "name": "פיננסים (XLF)",
           "ticker": "XLF",
-          "return_20d": -4.14,
+          "return_20d": -6.08,
           "trend": "יורד",
           "status": "נחלש/חלש"
         },
         {
           "name": "טכנולוגיה (XLK)",
           "ticker": "XLK",
-          "return_20d": -7.74,
+          "return_20d": -11.26,
           "trend": "יורד",
           "status": "נחלש/חלש"
         }
@@ -2272,7 +2272,7 @@
       "indicators": [
         {
           "name": "מרחק מממוצע נע 150 יום",
-          "val": "-7.69%",
+          "val": "-10.61%",
           "trend": "יורד",
           "status": "תקין/בריא",
           "score": 20,
@@ -2280,7 +2280,7 @@
         },
         {
           "name": "רוחב שוק (RSP מול מדד)",
-          "val": "0.3339",
+          "val": "0.3355",
           "trend": "עולה",
           "status": "ניטרלי",
           "score": 45,
@@ -2288,16 +2288,16 @@
         },
         {
           "name": "S5FI (% מניות מעל ממוצע 50)",
-          "val": "30.1%",
-          "trend": "ניטרלי",
+          "val": "30.2%",
+          "trend": "עולה",
           "status": "ניטרלי",
           "score": 55,
           "desc": "חולשה פנימית ברוחב השוק (S5FI נחלש)"
         },
         {
           "name": "סנטימנט ופחד (VIX)",
-          "val": "20.73",
-          "trend": "יורד",
+          "val": "26.23",
+          "trend": "עולה",
           "status": "סימן אזהרה",
           "score": 65,
           "desc": "פחד ותנודתיות מוגברת בשוק"
@@ -2320,7 +2320,7 @@
         },
         {
           "name": "תיאבון לסיכון (XLY / XLP)",
-          "val": "1.277",
+          "val": "1.272",
           "trend": "יורד",
           "status": "סימן אזהרה",
           "score": 75,
@@ -2331,13 +2331,9 @@
     "Russell 2000": {
       "weighted_risk_score": 51.2,
       "overall_status": "סיכון גבוה",
-      "conclusion": "השוק מתוח ונצפים סימני אזהרה. מומלץ לצמצם חשיפה בסקטורים: תעשייה (XLI), חומרים (XLB), בריאות (XLV), צריכה מחזורית (XLY), פיננסים (XLF), טכנולוגיה (XLK).",
+      "conclusion": "השוק מתוח ונצפים סימני אזהרה. מומלץ לצמצם חשיפה בסקטורים: צריכה בסיסית (XLP), תשתיות (XLU), נדל״ן (XLRE), אנרגיה (XLE), תעשייה (XLI), בריאות (XLV), חומרים (XLB), צריכה מחזורית (XLY), פיננסים (XLF), טכנולוגיה (XLK).",
       "is_divergent": false,
       "history": [
-        {
-          "date": "2026-10-30",
-          "score": 58.2
-        },
         {
           "date": "2026-10-31",
           "score": 40.8
@@ -2453,13 +2449,13 @@
         {
           "date": "2026-12-10",
           "score": 51.2
+        },
+        {
+          "date": "2026-12-11",
+          "score": 51.2
         }
       ],
       "rsp_chart": [
-        {
-          "date": "2026-06-22",
-          "ratio": 0.0695
-        },
         {
           "date": "2026-06-23",
           "ratio": 0.0699
@@ -2935,83 +2931,87 @@
         {
           "date": "2026-12-09",
           "ratio": 0.0798
+        },
+        {
+          "date": "2026-12-10",
+          "ratio": 0.08
         }
       ],
       "sectors": [
         {
           "name": "תקשורת (XLC)",
           "ticker": "XLC",
-          "return_20d": 2.52,
+          "return_20d": 1.83,
           "trend": "עולה",
           "status": "חזק"
         },
         {
           "name": "צריכה בסיסית (XLP)",
           "ticker": "XLP",
-          "return_20d": -0.07,
-          "trend": "ניטרלי",
-          "status": "ניטרלי"
-        },
-        {
-          "name": "תשתיות (XLU)",
-          "ticker": "XLU",
-          "return_20d": -0.23,
-          "trend": "ניטרלי",
-          "status": "ניטרלי"
-        },
-        {
-          "name": "אנרגיה (XLE)",
-          "ticker": "XLE",
-          "return_20d": -0.87,
-          "trend": "יורד",
-          "status": "ניטרלי"
-        },
-        {
-          "name": "נדל״ן (XLRE)",
-          "ticker": "XLRE",
-          "return_20d": -0.87,
-          "trend": "יורד",
-          "status": "ניטרלי"
-        },
-        {
-          "name": "תעשייה (XLI)",
-          "ticker": "XLI",
-          "return_20d": -1.4,
+          "return_20d": -1.26,
           "trend": "יורד",
           "status": "נחלש/חלש"
         },
         {
-          "name": "חומרים (XLB)",
-          "ticker": "XLB",
-          "return_20d": -2.34,
+          "name": "תשתיות (XLU)",
+          "ticker": "XLU",
+          "return_20d": -2.12,
+          "trend": "יורד",
+          "status": "נחלש/חלש"
+        },
+        {
+          "name": "נדל״ן (XLRE)",
+          "ticker": "XLRE",
+          "return_20d": -2.23,
+          "trend": "יורד",
+          "status": "נחלש/חלש"
+        },
+        {
+          "name": "אנרגיה (XLE)",
+          "ticker": "XLE",
+          "return_20d": -3.95,
+          "trend": "יורד",
+          "status": "נחלש/חלש"
+        },
+        {
+          "name": "תעשייה (XLI)",
+          "ticker": "XLI",
+          "return_20d": -4.12,
           "trend": "יורד",
           "status": "נחלש/חלש"
         },
         {
           "name": "בריאות (XLV)",
           "ticker": "XLV",
-          "return_20d": -2.72,
+          "return_20d": -4.36,
+          "trend": "יורד",
+          "status": "נחלש/חלש"
+        },
+        {
+          "name": "חומרים (XLB)",
+          "ticker": "XLB",
+          "return_20d": -4.95,
           "trend": "יורד",
           "status": "נחלש/חלש"
         },
         {
           "name": "צריכה מחזורית (XLY)",
           "ticker": "XLY",
-          "return_20d": -3.54,
+          "return_20d": -5.06,
           "trend": "יורד",
           "status": "נחלש/חלש"
         },
         {
           "name": "פיננסים (XLF)",
           "ticker": "XLF",
-          "return_20d": -4.14,
+          "return_20d": -6.08,
           "trend": "יורד",
           "status": "נחלש/חלש"
         },
         {
           "name": "טכנולוגיה (XLK)",
           "ticker": "XLK",
-          "return_20d": -7.74,
+          "return_20d": -11.26,
           "trend": "יורד",
           "status": "נחלש/חלש"
         }
@@ -3019,7 +3019,7 @@
       "indicators": [
         {
           "name": "מרחק מממוצע נע 150 יום",
-          "val": "-5.10%",
+          "val": "-7.90%",
           "trend": "יורד",
           "status": "תקין/בריא",
           "score": 20,
@@ -3027,7 +3027,7 @@
         },
         {
           "name": "רוחב שוק (RSP מול מדד)",
-          "val": "0.0798",
+          "val": "0.0800",
           "trend": "עולה",
           "status": "ניטרלי",
           "score": 45,
@@ -3035,16 +3035,16 @@
         },
         {
           "name": "S5FI (% מניות מעל ממוצע 50)",
-          "val": "30.1%",
-          "trend": "ניטרלי",
+          "val": "30.2%",
+          "trend": "עולה",
           "status": "ניטרלי",
           "score": 55,
           "desc": "חולשה פנימית ברוחב השוק (S5FI נחלש)"
         },
         {
           "name": "סנטימנט ופחד (VIX)",
-          "val": "20.73",
-          "trend": "יורד",
+          "val": "26.23",
+          "trend": "עולה",
           "status": "סימן אזהרה",
           "score": 65,
           "desc": "פחד ותנודתיות מוגברת בשוק"
@@ -3067,7 +3067,7 @@
         },
         {
           "name": "תיאבון לסיכון (XLY / XLP)",
-          "val": "1.277",
+          "val": "1.272",
           "trend": "יורד",
           "status": "סימן אזהרה",
           "score": 75,
@@ -3078,233 +3078,24 @@
   },
   "stock_opportunities": [
     {
-      "ticker": "AAPL",
-      "sector": "טכנולוגיה",
-      "current_price": 352.27,
-      "entry_limit": 346.24,
-      "stop_loss": 337.19,
-      "target_price": 373.39,
+      "ticker": "HON",
+      "sector": "תעשייה",
+      "current_price": 227.16,
+      "entry_limit": 224.04,
+      "stop_loss": 215.88,
+      "target_price": 248.52,
       "rr_ratio": 3.0,
-      "share_size": 22,
-      "position_value": 7617.28,
-      "relative_strength": 3.74,
+      "share_size": 24,
+      "position_value": 5376.96,
+      "relative_strength": 9.06,
       "rs_leader": true,
-      "healthy_pullback_vol": true,
+      "healthy_pullback_vol": false,
       "golden_fib_confluence": true,
-      "rsi": 49.8,
-      "avwap": 349.31,
-      "avwap_confluence": true,
-      "earnings_soon": false,
-      "score": 125,
-      "options_sentiment_score": null,
-      "options_premium_ratio": null,
-      "options_flow_status": null
-    },
-    {
-      "ticker": "JNJ",
-      "sector": "בריאות",
-      "current_price": 266.58,
-      "entry_limit": 262.61,
-      "stop_loss": 255.51,
-      "target_price": 288.81,
-      "rr_ratio": 3.69,
-      "share_size": 28,
-      "position_value": 7353.08,
-      "relative_strength": 0.16,
-      "rs_leader": true,
-      "healthy_pullback_vol": true,
-      "golden_fib_confluence": true,
-      "rsi": 44.2,
-      "avwap": 268.07,
-      "avwap_confluence": false,
-      "earnings_soon": false,
-      "score": 115,
-      "options_sentiment_score": null,
-      "options_premium_ratio": null,
-      "options_flow_status": null
-    },
-    {
-      "ticker": "AMZN",
-      "sector": "צריכה מחזורית",
-      "current_price": 257.55,
-      "entry_limit": 249.78,
-      "stop_loss": 238.13,
-      "target_price": 284.73,
-      "rr_ratio": 3.0,
-      "share_size": 17,
-      "position_value": 4246.26,
-      "relative_strength": 1.38,
-      "rs_leader": true,
-      "healthy_pullback_vol": true,
-      "golden_fib_confluence": true,
-      "rsi": 43.0,
-      "avwap": 257.41,
-      "avwap_confluence": false,
-      "earnings_soon": false,
-      "score": 105,
-      "options_sentiment_score": null,
-      "options_premium_ratio": null,
-      "options_flow_status": null
-    },
-    {
-      "ticker": "KO",
-      "sector": "צריכה בסיסית",
-      "current_price": 96.08,
-      "entry_limit": 94.66,
-      "stop_loss": 92.53,
-      "target_price": 101.05,
-      "rr_ratio": 3.0,
-      "share_size": 93,
-      "position_value": 8803.38,
-      "relative_strength": 3.63,
-      "rs_leader": true,
-      "healthy_pullback_vol": true,
-      "golden_fib_confluence": false,
-      "rsi": 44.3,
-      "avwap": 94.04,
+      "rsi": 59.0,
+      "avwap": 220.76,
       "avwap_confluence": true,
       "earnings_soon": false,
       "score": 105,
-      "options_sentiment_score": null,
-      "options_premium_ratio": null,
-      "options_flow_status": null
-    },
-    {
-      "ticker": "COP",
-      "sector": "אנרגיה",
-      "current_price": 136.12,
-      "entry_limit": 133.62,
-      "stop_loss": 129.87,
-      "target_price": 153.27,
-      "rr_ratio": 5.24,
-      "share_size": 53,
-      "position_value": 7081.86,
-      "relative_strength": 4.0,
-      "rs_leader": true,
-      "healthy_pullback_vol": true,
-      "golden_fib_confluence": true,
-      "rsi": 54.3,
-      "avwap": 138.17,
-      "avwap_confluence": false,
-      "earnings_soon": false,
-      "score": 80,
-      "options_sentiment_score": null,
-      "options_premium_ratio": null,
-      "options_flow_status": null
-    }
-  ],
-  "best_per_sector_opportunities": [
-    {
-      "ticker": "AAPL",
-      "sector": "טכנולוגיה",
-      "current_price": 352.27,
-      "entry_limit": 346.24,
-      "stop_loss": 337.19,
-      "target_price": 373.39,
-      "rr_ratio": 3.0,
-      "share_size": 22,
-      "position_value": 7617.28,
-      "relative_strength": 3.74,
-      "rs_leader": true,
-      "healthy_pullback_vol": true,
-      "golden_fib_confluence": true,
-      "rsi": 49.8,
-      "avwap": 349.31,
-      "avwap_confluence": true,
-      "earnings_soon": false,
-      "score": 125,
-      "options_sentiment_score": null,
-      "options_premium_ratio": null,
-      "options_flow_status": null
-    },
-    {
-      "ticker": "JNJ",
-      "sector": "בריאות",
-      "current_price": 266.58,
-      "entry_limit": 262.61,
-      "stop_loss": 255.51,
-      "target_price": 288.81,
-      "rr_ratio": 3.69,
-      "share_size": 28,
-      "position_value": 7353.08,
-      "relative_strength": 0.16,
-      "rs_leader": true,
-      "healthy_pullback_vol": true,
-      "golden_fib_confluence": true,
-      "rsi": 44.2,
-      "avwap": 268.07,
-      "avwap_confluence": false,
-      "earnings_soon": false,
-      "score": 115,
-      "options_sentiment_score": null,
-      "options_premium_ratio": null,
-      "options_flow_status": null
-    },
-    {
-      "ticker": "AMZN",
-      "sector": "צריכה מחזורית",
-      "current_price": 257.55,
-      "entry_limit": 249.78,
-      "stop_loss": 238.13,
-      "target_price": 284.73,
-      "rr_ratio": 3.0,
-      "share_size": 17,
-      "position_value": 4246.26,
-      "relative_strength": 1.38,
-      "rs_leader": true,
-      "healthy_pullback_vol": true,
-      "golden_fib_confluence": true,
-      "rsi": 43.0,
-      "avwap": 257.41,
-      "avwap_confluence": false,
-      "earnings_soon": false,
-      "score": 105,
-      "options_sentiment_score": null,
-      "options_premium_ratio": null,
-      "options_flow_status": null
-    },
-    {
-      "ticker": "KO",
-      "sector": "צריכה בסיסית",
-      "current_price": 96.08,
-      "entry_limit": 94.66,
-      "stop_loss": 92.53,
-      "target_price": 101.05,
-      "rr_ratio": 3.0,
-      "share_size": 93,
-      "position_value": 8803.38,
-      "relative_strength": 3.63,
-      "rs_leader": true,
-      "healthy_pullback_vol": true,
-      "golden_fib_confluence": false,
-      "rsi": 44.3,
-      "avwap": 94.04,
-      "avwap_confluence": true,
-      "earnings_soon": false,
-      "score": 105,
-      "options_sentiment_score": null,
-      "options_premium_ratio": null,
-      "options_flow_status": null
-    },
-    {
-      "ticker": "COP",
-      "sector": "אנרגיה",
-      "current_price": 136.12,
-      "entry_limit": 133.62,
-      "stop_loss": 129.87,
-      "target_price": 153.27,
-      "rr_ratio": 5.24,
-      "share_size": 53,
-      "position_value": 7081.86,
-      "relative_strength": 4.0,
-      "rs_leader": true,
-      "healthy_pullback_vol": true,
-      "golden_fib_confluence": true,
-      "rsi": 54.3,
-      "avwap": 138.17,
-      "avwap_confluence": false,
-      "earnings_soon": false,
-      "score": 80,
       "options_sentiment_score": null,
       "options_premium_ratio": null,
       "options_flow_status": null
@@ -3312,22 +3103,300 @@
     {
       "ticker": "NEE",
       "sector": "תשתיות",
-      "current_price": 84.91,
-      "entry_limit": 83.97,
-      "stop_loss": 82.22,
+      "current_price": 82.43,
+      "entry_limit": 81.61,
+      "stop_loss": 79.78,
       "target_price": 89.38,
-      "rr_ratio": 3.09,
-      "share_size": 114,
-      "position_value": 9572.58,
-      "relative_strength": 4.08,
+      "rr_ratio": 4.25,
+      "share_size": 109,
+      "position_value": 8895.49,
+      "relative_strength": 4.44,
+      "rs_leader": true,
+      "healthy_pullback_vol": false,
+      "golden_fib_confluence": true,
+      "rsi": 46.3,
+      "avwap": 82.27,
+      "avwap_confluence": true,
+      "earnings_soon": false,
+      "score": 105,
+      "options_sentiment_score": null,
+      "options_premium_ratio": null,
+      "options_flow_status": null
+    },
+    {
+      "ticker": "KO",
+      "sector": "צריכה בסיסית",
+      "current_price": 95.18,
+      "entry_limit": 93.83,
+      "stop_loss": 91.8,
+      "target_price": 100.0,
+      "rr_ratio": 3.04,
+      "share_size": 98,
+      "position_value": 9195.34,
+      "relative_strength": 5.31,
       "rs_leader": true,
       "healthy_pullback_vol": true,
       "golden_fib_confluence": false,
-      "rsi": 54.4,
-      "avwap": 82.25,
+      "rsi": 48.4,
+      "avwap": 94.06,
+      "avwap_confluence": true,
+      "earnings_soon": false,
+      "score": 105,
+      "options_sentiment_score": null,
+      "options_premium_ratio": null,
+      "options_flow_status": null
+    },
+    {
+      "ticker": "AAPL",
+      "sector": "טכנולוגיה",
+      "current_price": 341.43,
+      "entry_limit": 338.02,
+      "stop_loss": 328.75,
+      "target_price": 365.83,
+      "rr_ratio": 3.0,
+      "share_size": 21,
+      "position_value": 7098.42,
+      "relative_strength": 3.29,
+      "rs_leader": true,
+      "healthy_pullback_vol": true,
+      "golden_fib_confluence": true,
+      "rsi": 43.1,
+      "avwap": 349.15,
       "avwap_confluence": false,
       "earnings_soon": false,
-      "score": 70,
+      "score": 95,
+      "options_sentiment_score": null,
+      "options_premium_ratio": null,
+      "options_flow_status": null
+    },
+    {
+      "ticker": "LIN",
+      "sector": "חומרים",
+      "current_price": 507.98,
+      "entry_limit": 502.9,
+      "stop_loss": 490.71,
+      "target_price": 539.47,
+      "rr_ratio": 3.0,
+      "share_size": 16,
+      "position_value": 8046.4,
+      "relative_strength": 4.6,
+      "rs_leader": true,
+      "healthy_pullback_vol": true,
+      "golden_fib_confluence": false,
+      "rsi": 49.6,
+      "avwap": 500.87,
+      "avwap_confluence": true,
+      "earnings_soon": false,
+      "score": 95,
+      "options_sentiment_score": null,
+      "options_premium_ratio": null,
+      "options_flow_status": null
+    }
+  ],
+  "best_per_sector_opportunities": [
+    {
+      "ticker": "HON",
+      "sector": "תעשייה",
+      "current_price": 227.16,
+      "entry_limit": 224.04,
+      "stop_loss": 215.88,
+      "target_price": 248.52,
+      "rr_ratio": 3.0,
+      "share_size": 24,
+      "position_value": 5376.96,
+      "relative_strength": 9.06,
+      "rs_leader": true,
+      "healthy_pullback_vol": false,
+      "golden_fib_confluence": true,
+      "rsi": 59.0,
+      "avwap": 220.76,
+      "avwap_confluence": true,
+      "earnings_soon": false,
+      "score": 105,
+      "options_sentiment_score": null,
+      "options_premium_ratio": null,
+      "options_flow_status": null
+    },
+    {
+      "ticker": "NEE",
+      "sector": "תשתיות",
+      "current_price": 82.43,
+      "entry_limit": 81.61,
+      "stop_loss": 79.78,
+      "target_price": 89.38,
+      "rr_ratio": 4.25,
+      "share_size": 109,
+      "position_value": 8895.49,
+      "relative_strength": 4.44,
+      "rs_leader": true,
+      "healthy_pullback_vol": false,
+      "golden_fib_confluence": true,
+      "rsi": 46.3,
+      "avwap": 82.27,
+      "avwap_confluence": true,
+      "earnings_soon": false,
+      "score": 105,
+      "options_sentiment_score": null,
+      "options_premium_ratio": null,
+      "options_flow_status": null
+    },
+    {
+      "ticker": "KO",
+      "sector": "צריכה בסיסית",
+      "current_price": 95.18,
+      "entry_limit": 93.83,
+      "stop_loss": 91.8,
+      "target_price": 100.0,
+      "rr_ratio": 3.04,
+      "share_size": 98,
+      "position_value": 9195.34,
+      "relative_strength": 5.31,
+      "rs_leader": true,
+      "healthy_pullback_vol": true,
+      "golden_fib_confluence": false,
+      "rsi": 48.4,
+      "avwap": 94.06,
+      "avwap_confluence": true,
+      "earnings_soon": false,
+      "score": 105,
+      "options_sentiment_score": null,
+      "options_premium_ratio": null,
+      "options_flow_status": null
+    },
+    {
+      "ticker": "AAPL",
+      "sector": "טכנולוגיה",
+      "current_price": 341.43,
+      "entry_limit": 338.02,
+      "stop_loss": 328.75,
+      "target_price": 365.83,
+      "rr_ratio": 3.0,
+      "share_size": 21,
+      "position_value": 7098.42,
+      "relative_strength": 3.29,
+      "rs_leader": true,
+      "healthy_pullback_vol": true,
+      "golden_fib_confluence": true,
+      "rsi": 43.1,
+      "avwap": 349.15,
+      "avwap_confluence": false,
+      "earnings_soon": false,
+      "score": 95,
+      "options_sentiment_score": null,
+      "options_premium_ratio": null,
+      "options_flow_status": null
+    },
+    {
+      "ticker": "LIN",
+      "sector": "חומרים",
+      "current_price": 507.98,
+      "entry_limit": 502.9,
+      "stop_loss": 490.71,
+      "target_price": 539.47,
+      "rr_ratio": 3.0,
+      "share_size": 16,
+      "position_value": 8046.4,
+      "relative_strength": 4.6,
+      "rs_leader": true,
+      "healthy_pullback_vol": true,
+      "golden_fib_confluence": false,
+      "rsi": 49.6,
+      "avwap": 500.87,
+      "avwap_confluence": true,
+      "earnings_soon": false,
+      "score": 95,
+      "options_sentiment_score": null,
+      "options_premium_ratio": null,
+      "options_flow_status": null
+    },
+    {
+      "ticker": "LLY",
+      "sector": "בריאות",
+      "current_price": 1369.98,
+      "entry_limit": 1356.28,
+      "stop_loss": 1310.66,
+      "target_price": 1493.14,
+      "rr_ratio": 3.0,
+      "share_size": 4,
+      "position_value": 5425.12,
+      "relative_strength": 3.18,
+      "rs_leader": true,
+      "healthy_pullback_vol": true,
+      "golden_fib_confluence": false,
+      "rsi": 53.8,
+      "avwap": 1358.8,
+      "avwap_confluence": true,
+      "earnings_soon": false,
+      "score": 90,
+      "options_sentiment_score": null,
+      "options_premium_ratio": null,
+      "options_flow_status": null
+    },
+    {
+      "ticker": "AMZN",
+      "sector": "צריכה מחזורית",
+      "current_price": 249.89,
+      "entry_limit": 247.39,
+      "stop_loss": 236.42,
+      "target_price": 280.3,
+      "rr_ratio": 3.0,
+      "share_size": 18,
+      "position_value": 4453.02,
+      "relative_strength": 0.52,
+      "rs_leader": true,
+      "healthy_pullback_vol": true,
+      "golden_fib_confluence": true,
+      "rsi": 44.7,
+      "avwap": 257.29,
+      "avwap_confluence": false,
+      "earnings_soon": false,
+      "score": 80,
+      "options_sentiment_score": null,
+      "options_premium_ratio": null,
+      "options_flow_status": null
+    },
+    {
+      "ticker": "COP",
+      "sector": "אנרגיה",
+      "current_price": 135.2,
+      "entry_limit": 133.85,
+      "stop_loss": 130.11,
+      "target_price": 153.27,
+      "rr_ratio": 5.19,
+      "share_size": 53,
+      "position_value": 7094.05,
+      "relative_strength": 4.25,
+      "rs_leader": true,
+      "healthy_pullback_vol": true,
+      "golden_fib_confluence": true,
+      "rsi": 50.5,
+      "avwap": 138.13,
+      "avwap_confluence": false,
+      "earnings_soon": false,
+      "score": 80,
+      "options_sentiment_score": null,
+      "options_premium_ratio": null,
+      "options_flow_status": null
+    },
+    {
+      "ticker": "SPG",
+      "sector": "נדל״ן",
+      "current_price": 226.16,
+      "entry_limit": 223.9,
+      "stop_loss": 219.56,
+      "target_price": 236.92,
+      "rr_ratio": 3.0,
+      "share_size": 46,
+      "position_value": 10299.4,
+      "relative_strength": 4.86,
+      "rs_leader": true,
+      "healthy_pullback_vol": false,
+      "golden_fib_confluence": false,
+      "rsi": 56.4,
+      "avwap": 219.45,
+      "avwap_confluence": false,
+      "earnings_soon": false,
+      "score": 65,
       "options_sentiment_score": null,
       "options_premium_ratio": null,
       "options_flow_status": null
@@ -3335,89 +3404,20 @@
     {
       "ticker": "META",
       "sector": "תקשורת",
-      "current_price": 651.17,
-      "entry_limit": 629.24,
-      "stop_loss": 596.35,
+      "current_price": 649.34,
+      "entry_limit": 627.62,
+      "stop_loss": 595.04,
       "target_price": 779.82,
-      "rr_ratio": 4.58,
+      "rr_ratio": 4.67,
       "share_size": 6,
-      "position_value": 3775.44,
-      "relative_strength": 8.18,
+      "position_value": 3765.72,
+      "relative_strength": 11.21,
       "rs_leader": true,
       "healthy_pullback_vol": false,
       "golden_fib_confluence": false,
-      "rsi": 57.7,
-      "avwap": 621.23,
+      "rsi": 62.9,
+      "avwap": 623.55,
       "avwap_confluence": true,
-      "earnings_soon": false,
-      "score": 65,
-      "options_sentiment_score": null,
-      "options_premium_ratio": null,
-      "options_flow_status": null
-    },
-    {
-      "ticker": "CAT",
-      "sector": "תעשייה",
-      "current_price": 574.87,
-      "entry_limit": 555.56,
-      "stop_loss": 526.59,
-      "target_price": 874.87,
-      "rr_ratio": 11.02,
-      "share_size": 6,
-      "position_value": 3333.36,
-      "relative_strength": 0.17,
-      "rs_leader": true,
-      "healthy_pullback_vol": true,
-      "golden_fib_confluence": false,
-      "rsi": 54.1,
-      "avwap": 561.67,
-      "avwap_confluence": true,
-      "earnings_soon": false,
-      "score": 65,
-      "options_sentiment_score": null,
-      "options_premium_ratio": null,
-      "options_flow_status": null
-    },
-    {
-      "ticker": "AMT",
-      "sector": "נדל״ן",
-      "current_price": 190.65,
-      "entry_limit": 187.18,
-      "stop_loss": 181.97,
-      "target_price": 202.81,
-      "rr_ratio": 3.0,
-      "share_size": 38,
-      "position_value": 7112.84,
-      "relative_strength": 4.83,
-      "rs_leader": true,
-      "healthy_pullback_vol": false,
-      "golden_fib_confluence": false,
-      "rsi": 58.4,
-      "avwap": 183.84,
-      "avwap_confluence": false,
-      "earnings_soon": false,
-      "score": 65,
-      "options_sentiment_score": null,
-      "options_premium_ratio": null,
-      "options_flow_status": null
-    },
-    {
-      "ticker": "NEM",
-      "sector": "חומרים",
-      "current_price": 114.58,
-      "entry_limit": 111.02,
-      "stop_loss": 105.68,
-      "target_price": 127.76,
-      "rr_ratio": 3.13,
-      "share_size": 37,
-      "position_value": 4107.74,
-      "relative_strength": 1.58,
-      "rs_leader": true,
-      "healthy_pullback_vol": false,
-      "golden_fib_confluence": true,
-      "rsi": 62.6,
-      "avwap": 105.36,
-      "avwap_confluence": false,
       "earnings_soon": false,
       "score": 60,
       "options_sentiment_score": null,
@@ -3425,87 +3425,30 @@
       "options_flow_status": null
     },
     {
-      "ticker": "BAC",
+      "ticker": "GS",
       "sector": "פיננסים",
-      "current_price": 46.44,
-      "entry_limit": 45.95,
-      "stop_loss": 44.62,
-      "target_price": 58.99,
-      "rr_ratio": 9.8,
-      "share_size": 150,
-      "position_value": 6892.5,
-      "relative_strength": -3.11,
+      "current_price": 790.64,
+      "entry_limit": 782.73,
+      "stop_loss": 748.95,
+      "target_price": 962.06,
+      "rr_ratio": 5.31,
+      "share_size": 5,
+      "position_value": 3913.65,
+      "relative_strength": -5.86,
       "rs_leader": false,
-      "healthy_pullback_vol": false,
+      "healthy_pullback_vol": true,
       "golden_fib_confluence": false,
-      "rsi": 33.1,
-      "avwap": 46.47,
-      "avwap_confluence": true,
+      "rsi": 39.5,
+      "avwap": 816.8,
+      "avwap_confluence": false,
       "earnings_soon": false,
-      "score": 45,
+      "score": 30,
       "options_sentiment_score": null,
       "options_premium_ratio": null,
       "options_flow_status": null
     }
   ],
   "forward_tracking": [
-    {
-      "ticker": "BAC",
-      "sector": "פיננסים",
-      "created_date": "2026-11-25",
-      "entry_limit": 47.63,
-      "stop_loss": 46.26,
-      "target_price": 63.83,
-      "rr_ratio": 11.82,
-      "status": "LOSS",
-      "filled_date": "2026-11-26",
-      "closed_date": "2026-12-09"
-    },
-    {
-      "ticker": "META",
-      "sector": "תקשורת",
-      "created_date": "2026-11-25",
-      "entry_limit": 590.44,
-      "stop_loss": 561.26,
-      "target_price": 779.82,
-      "rr_ratio": 6.49,
-      "status": "LOSS",
-      "filled_date": "2026-11-26",
-      "closed_date": "2026-11-27"
-    },
-    {
-      "ticker": "JNJ",
-      "sector": "בריאות",
-      "created_date": "2026-11-26",
-      "entry_limit": 268.77,
-      "stop_loss": 261.02,
-      "target_price": 292.02,
-      "rr_ratio": 3.0,
-      "status": "FILLED",
-      "filled_date": "2026-11-27"
-    },
-    {
-      "ticker": "AMT",
-      "sector": "נדל״ן",
-      "created_date": "2026-11-26",
-      "entry_limit": 180.82,
-      "stop_loss": 175.17,
-      "target_price": 202.5,
-      "rr_ratio": 3.84,
-      "status": "FILLED",
-      "filled_date": "2026-11-27"
-    },
-    {
-      "ticker": "PLD",
-      "sector": "נדל״ן",
-      "created_date": "2026-11-26",
-      "entry_limit": 124.99,
-      "stop_loss": 121.93,
-      "target_price": 137.89,
-      "rr_ratio": 4.22,
-      "status": "FILLED",
-      "filled_date": "2026-11-27"
-    },
     {
       "ticker": "BAC",
       "sector": "פיננסים",
@@ -3629,8 +3572,9 @@
       "stop_loss": 259.06,
       "target_price": 288.81,
       "rr_ratio": 3.17,
-      "status": "FILLED",
-      "filled_date": "2026-12-02"
+      "status": "LOSS",
+      "filled_date": "2026-12-02",
+      "closed_date": "2026-12-11"
     },
     {
       "ticker": "GE",
@@ -3857,7 +3801,8 @@
       "stop_loss": 334.83,
       "target_price": 370.39,
       "rr_ratio": 3.0,
-      "status": "PENDING"
+      "status": "FILLED",
+      "filled_date": "2026-12-11"
     },
     {
       "ticker": "AMT",
@@ -3967,7 +3912,8 @@
       "stop_loss": 337.19,
       "target_price": 373.39,
       "rr_ratio": 3.0,
-      "status": "PENDING"
+      "status": "FILLED",
+      "filled_date": "2026-12-11"
     },
     {
       "ticker": "JNJ",
@@ -3977,7 +3923,8 @@
       "stop_loss": 255.51,
       "target_price": 288.81,
       "rr_ratio": 3.69,
-      "status": "PENDING"
+      "status": "FILLED",
+      "filled_date": "2026-12-11"
     },
     {
       "ticker": "AMZN",
@@ -3987,7 +3934,8 @@
       "stop_loss": 238.13,
       "target_price": 284.73,
       "rr_ratio": 3.0,
-      "status": "PENDING"
+      "status": "FILLED",
+      "filled_date": "2026-12-11"
     },
     {
       "ticker": "KO",
@@ -3997,7 +3945,8 @@
       "stop_loss": 92.53,
       "target_price": 101.05,
       "rr_ratio": 3.0,
-      "status": "PENDING"
+      "status": "FILLED",
+      "filled_date": "2026-12-11"
     },
     {
       "ticker": "COP",
@@ -4008,14 +3957,60 @@
       "target_price": 153.27,
       "rr_ratio": 5.24,
       "status": "PENDING"
+    },
+    {
+      "ticker": "HON",
+      "sector": "תעשייה",
+      "created_date": "2026-12-11",
+      "entry_limit": 224.04,
+      "stop_loss": 215.88,
+      "target_price": 248.52,
+      "rr_ratio": 3.0,
+      "status": "PENDING"
+    },
+    {
+      "ticker": "NEE",
+      "sector": "תשתיות",
+      "created_date": "2026-12-11",
+      "entry_limit": 81.61,
+      "stop_loss": 79.78,
+      "target_price": 89.38,
+      "rr_ratio": 4.25,
+      "status": "PENDING"
+    },
+    {
+      "ticker": "KO",
+      "sector": "צריכה בסיסית",
+      "created_date": "2026-12-11",
+      "entry_limit": 93.83,
+      "stop_loss": 91.8,
+      "target_price": 100.0,
+      "rr_ratio": 3.04,
+      "status": "PENDING"
+    },
+    {
+      "ticker": "AAPL",
+      "sector": "טכנולוגיה",
+      "created_date": "2026-12-11",
+      "entry_limit": 338.02,
+      "stop_loss": 328.75,
+      "target_price": 365.83,
+      "rr_ratio": 3.0,
+      "status": "PENDING"
+    },
+    {
+      "ticker": "LIN",
+      "sector": "חומרים",
+      "created_date": "2026-12-11",
+      "entry_limit": 502.9,
+      "stop_loss": 490.71,
+      "target_price": 539.47,
+      "rr_ratio": 3.0,
+      "status": "PENDING"
     }
   ],
   "history": {
     "S&P 500": [
-      {
-        "date": "2026-10-30",
-        "score": 58.2
-      },
       {
         "date": "2026-10-31",
         "score": 40.8
@@ -4131,13 +4126,13 @@
       {
         "date": "2026-12-10",
         "score": 51.2
+      },
+      {
+        "date": "2026-12-11",
+        "score": 51.2
       }
     ],
     "NASDAQ": [
-      {
-        "date": "2026-10-30",
-        "score": 58.2
-      },
       {
         "date": "2026-10-31",
         "score": 40.8
@@ -4252,15 +4247,15 @@
       },
       {
         "date": "2026-12-10",
+        "score": 51.2
+      },
+      {
+        "date": "2026-12-11",
         "score": 51.2
       }
     ],
     "QQQ": [
       {
-        "date": "2026-10-30",
-        "score": 58.2
-      },
-      {
         "date": "2026-10-31",
         "score": 40.8
       },
@@ -4375,13 +4370,13 @@
       {
         "date": "2026-12-10",
         "score": 51.2
+      },
+      {
+        "date": "2026-12-11",
+        "score": 51.2
       }
     ],
     "Russell 2000": [
-      {
-        "date": "2026-10-30",
-        "score": 58.2
-      },
       {
         "date": "2026-10-31",
         "score": 40.8
@@ -4496,6 +4491,10 @@
       },
       {
         "date": "2026-12-10",
+        "score": 51.2
+      },
+      {
+        "date": "2026-12-11",
         "score": 51.2
       }
     ]
