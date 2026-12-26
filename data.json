@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-25 20:00:01 UTC",
+  "updated_at": "2026-12-26 01:28:29 UTC",
   "fear_and_greed": {
     "score": 54.3,
     "rating": "ניטרלי",
-    "updated_at": "2026-12-25"
+    "updated_at": "2026-12-26"
   },
   "skew_index": 152.37,
-  "win_rate": 8.8,
+  "win_rate": 6.7,
   "global_sectors": [
     {
       "name": "תקשורת (XLC)",
@@ -93,10 +93,6 @@
       "conclusion": "השוק במצב תקין אך דורש מעקב. מומלץ לעקוב אחר: בריאות (XLV), פיננסים (XLF), צריכה בסיסית (XLP), חומרים (XLB).",
       "is_divergent": false,
       "history": [
-        {
-          "date": "2026-11-13",
-          "score": 54.8
-        },
         {
           "date": "2026-11-14",
           "score": 54.8
@@ -211,6 +207,10 @@
         },
         {
           "date": "2026-12-25",
+          "score": 49.2
+        },
+        {
+          "date": "2026-12-26",
           "score": 49.2
         }
       ],
@@ -841,10 +841,6 @@
       "is_divergent": true,
       "history": [
         {
-          "date": "2026-11-13",
-          "score": 54.8
-        },
-        {
           "date": "2026-11-14",
           "score": 54.8
         },
@@ -958,6 +954,10 @@
         },
         {
           "date": "2026-12-25",
+          "score": 49.2
+        },
+        {
+          "date": "2026-12-26",
           "score": 49.2
         }
       ],
@@ -1588,10 +1588,6 @@
       "is_divergent": true,
       "history": [
         {
-          "date": "2026-11-13",
-          "score": 54.8
-        },
-        {
           "date": "2026-11-14",
           "score": 54.8
         },
@@ -1705,6 +1701,10 @@
         },
         {
           "date": "2026-12-25",
+          "score": 49.2
+        },
+        {
+          "date": "2026-12-26",
           "score": 49.2
         }
       ],
@@ -2335,10 +2335,6 @@
       "is_divergent": false,
       "history": [
         {
-          "date": "2026-11-13",
-          "score": 48.8
-        },
-        {
           "date": "2026-11-14",
           "score": 48.8
         },
@@ -2452,6 +2448,10 @@
         },
         {
           "date": "2026-12-25",
+          "score": 40.2
+        },
+        {
+          "date": "2026-12-26",
           "score": 40.2
         }
       ],
@@ -3450,62 +3450,6 @@
   ],
   "forward_tracking": [
     {
-      "ticker": "META",
-      "sector": "תקשורת",
-      "created_date": "2026-12-15",
-      "entry_limit": 637.73,
-      "stop_loss": 605.61,
-      "target_price": 779.22,
-      "rr_ratio": 4.41,
-      "status": "FILLED",
-      "filled_date": "2026-12-16"
-    },
-    {
-      "ticker": "HD",
-      "sector": "צריכה מחזורית",
-      "created_date": "2026-12-15",
-      "entry_limit": 336.23,
-      "stop_loss": 326.8,
-      "target_price": 364.52,
-      "rr_ratio": 3.0,
-      "status": "LOSS",
-      "filled_date": "2026-12-16",
-      "closed_date": "2026-12-17"
-    },
-    {
-      "ticker": "LLY",
-      "sector": "בריאות",
-      "created_date": "2026-12-16",
-      "entry_limit": 1317.8,
-      "stop_loss": 1276.82,
-      "target_price": 1475.25,
-      "rr_ratio": 3.84,
-      "status": "FILLED",
-      "filled_date": "2026-12-17"
-    },
-    {
-      "ticker": "COST",
-      "sector": "צריכה בסיסית",
-      "created_date": "2026-12-16",
-      "entry_limit": 998.0,
-      "stop_loss": 974.74,
-      "target_price": 1118.45,
-      "rr_ratio": 5.18,
-      "status": "FILLED",
-      "filled_date": "2026-12-17"
-    },
-    {
-      "ticker": "PG",
-      "sector": "צריכה בסיסית",
-      "created_date": "2026-12-16",
-      "entry_limit": 170.82,
-      "stop_loss": 167.87,
-      "target_price": 179.67,
-      "rr_ratio": 3.0,
-      "status": "FILLED",
-      "filled_date": "2026-12-17"
-    },
-    {
       "ticker": "HD",
       "sector": "צריכה מחזורית",
       "created_date": "2026-12-16",
@@ -3981,7 +3925,8 @@
       "stop_loss": 359.1,
       "target_price": 441.7,
       "rr_ratio": 3.0,
-      "status": "PENDING"
+      "status": "FILLED",
+      "filled_date": "2026-12-26"
     },
     {
       "ticker": "NEE",
@@ -3991,7 +3936,8 @@
       "stop_loss": 80.97,
       "target_price": 89.38,
       "rr_ratio": 3.7,
-      "status": "PENDING"
+      "status": "FILLED",
+      "filled_date": "2026-12-26"
     },
     {
       "ticker": "AAPL",
@@ -4001,7 +3947,8 @@
       "stop_loss": 332.79,
       "target_price": 363.71,
       "rr_ratio": 3.0,
-      "status": "PENDING"
+      "status": "FILLED",
+      "filled_date": "2026-12-26"
     },
     {
       "ticker": "KO",
@@ -4011,7 +3958,8 @@
       "stop_loss": 91.32,
       "target_price": 100.0,
       "rr_ratio": 4.26,
-      "status": "PENDING"
+      "status": "FILLED",
+      "filled_date": "2026-12-26"
     },
     {
       "ticker": "LIN",
@@ -4021,15 +3969,62 @@
       "stop_loss": 491.88,
       "target_price": 532.9,
       "rr_ratio": 3.18,
+      "status": "FILLED",
+      "filled_date": "2026-12-26"
+    },
+    {
+      "ticker": "TSLA",
+      "sector": "צריכה מחזורית",
+      "created_date": "2026-12-26",
+      "entry_limit": 379.75,
+      "stop_loss": 359.1,
+      "target_price": 441.7,
+      "rr_ratio": 3.0,
+      "status": "PENDING"
+    },
+    {
+      "ticker": "NEE",
+      "sector": "תשתיות",
+      "created_date": "2026-12-26",
+      "entry_limit": 82.76,
+      "stop_loss": 80.97,
+      "target_price": 89.38,
+      "rr_ratio": 3.7,
+      "status": "PENDING"
+    },
+    {
+      "ticker": "AAPL",
+      "sector": "טכנולוגיה",
+      "created_date": "2026-12-26",
+      "entry_limit": 340.52,
+      "stop_loss": 332.79,
+      "target_price": 363.71,
+      "rr_ratio": 3.0,
+      "status": "PENDING"
+    },
+    {
+      "ticker": "KO",
+      "sector": "צריכה בסיסית",
+      "created_date": "2026-12-26",
+      "entry_limit": 92.97,
+      "stop_loss": 91.32,
+      "target_price": 100.0,
+      "rr_ratio": 4.26,
+      "status": "PENDING"
+    },
+    {
+      "ticker": "LIN",
+      "sector": "חומרים",
+      "created_date": "2026-12-26",
+      "entry_limit": 501.7,
+      "stop_loss": 491.88,
+      "target_price": 532.9,
+      "rr_ratio": 3.18,
       "status": "PENDING"
     }
   ],
   "history": {
     "S&P 500": [
-      {
-        "date": "2026-11-13",
-        "score": 54.8
-      },
       {
         "date": "2026-11-14",
         "score": 54.8
@@ -4145,13 +4140,13 @@
       {
         "date": "2026-12-25",
         "score": 49.2
+      },
+      {
+        "date": "2026-12-26",
+        "score": 49.2
       }
     ],
     "NASDAQ": [
-      {
-        "date": "2026-11-13",
-        "score": 54.8
-      },
       {
         "date": "2026-11-14",
         "score": 54.8
@@ -4266,15 +4261,15 @@
       },
       {
         "date": "2026-12-25",
+        "score": 49.2
+      },
+      {
+        "date": "2026-12-26",
         "score": 49.2
       }
     ],
     "QQQ": [
       {
-        "date": "2026-11-13",
-        "score": 54.8
-      },
-      {
         "date": "2026-11-14",
         "score": 54.8
       },
@@ -4389,13 +4384,13 @@
       {
         "date": "2026-12-25",
         "score": 49.2
+      },
+      {
+        "date": "2026-12-26",
+        "score": 49.2
       }
     ],
     "Russell 2000": [
-      {
-        "date": "2026-11-13",
-        "score": 48.8
-      },
       {
         "date": "2026-11-14",
         "score": 48.8
@@ -4510,6 +4505,10 @@
       },
       {
         "date": "2026-12-25",
+        "score": 40.2
+      },
+      {
+        "date": "2026-12-26",
         "score": 40.2
       }
     ]
